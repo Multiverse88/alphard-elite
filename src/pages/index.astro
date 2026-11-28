@@ -73,6 +73,8 @@ const faqJsonLd = {
     <link rel="icon" type="image/png" href={siteData.seo.pngIcon} />
     <link rel="apple-touch-icon" href={siteData.seo.appleTouchIcon} />
     <link rel="canonical" href={siteData.seo.canonicalUrl} />
+    <link rel="alternate" hreflang="id" href={new URL('/', siteData.seo.canonicalUrl).href} />
+    <link rel="alternate" hreflang="en" href={new URL('/', siteData.seo.canonicalUrl).href} />
     <meta property="og:title" content={siteData.seo.title} />
     <meta property="og:description" content={siteData.seo.description} />
     <meta property="og:image" content={siteData.seo.image} />
