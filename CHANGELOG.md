@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Generate `/sitemap.xml` from the public landing pages and advertise it in `robots.txt`.
+
 
 ## 2026-10-27 — Self-hosted CMS, FAQ, & Wedding Car / Mobil Pengantin pages
 
